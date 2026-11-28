@@ -1,0 +1,15 @@
+name: Idea
+description: Something to add to Hunkbot or change in it. Written in English.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are written in English, whatever language you speak. `hunkbot issue draft --kind idea` writes one for you.
+  - type: textarea
+    id: details
+    attributes:
+      label: The idea, in English
+      description: What you would like Hunkbot to do, and what it would let you do.
+    validations:
+      required: true

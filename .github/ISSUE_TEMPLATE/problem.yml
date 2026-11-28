@@ -1,0 +1,15 @@
+name: Problem
+description: Something in Hunkbot failed or did not do what it said. Written in English.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are written in English, whatever language you speak. `hunkbot issue draft --kind problem` writes one for you, its secrets hidden.
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened, in English
+      description: What you ran, what Hunkbot said, and what you expected. Hide every token and key.
+    validations:
+      required: true
